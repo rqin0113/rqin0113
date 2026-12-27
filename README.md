@@ -1,4 +1,4 @@
-# Hi, I'm $\color{#E5484D}{\textsf{Riza}}$
+# Hi, I'm Riza
 
 CS & Finance + Stats @ $\color{#C99700}{\textsf{University of Waterloo}}$
 
